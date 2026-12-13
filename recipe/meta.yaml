@@ -1,13 +1,13 @@
 {% set name = "xsdata-pydantic" %}
-{% set version = "24.5" %}
+{% set version = "26.12" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/xsdata_pydantic-{{ version }}.tar.gz
-  sha256: e3c8758133195657ece578537eda6c7ebd8419f77abf6b90fd4ced96e348129b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xsdata_pydantic-{{ version }}.tar.gz
+  sha256: 46b2eabdd85f465cc1159557709bad6559ffc33cd44211f6a05a0803e29500fb
 
 build:
   noarch: python
