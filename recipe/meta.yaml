@@ -22,7 +22,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - pydantic >=2.6
-    - xsdata >=24.5
+    - xsdata >=26.11
 
 test:
   imports:
