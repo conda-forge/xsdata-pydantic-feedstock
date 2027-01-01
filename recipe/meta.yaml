@@ -17,11 +17,11 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools >=61.2
+    - setuptools >=77.0.0
     - pip
   run:
     - python >={{ python_min }}
-    - pydantic >=2.6
+    - pydantic >=2.11
     - xsdata >=26.11
 
 test:
@@ -34,7 +34,7 @@ test:
     - pip
 
 about:
-  summary: xsdata pydantic plugin
+  summary: Generate pydantic models from XML schemas, and read and write XML and JSON with them
   dev_url: https://github.com/tefra/xsdata-pydantic
   home: https://xsdata-pydantic.readthedocs.io/en/latest/
   license: MIT
