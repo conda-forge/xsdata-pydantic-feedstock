@@ -190,4 +190,5 @@ Feedstock Maintainers
 =====================
 
 * [@psalvaggio](https://github.com/psalvaggio/)
+* [@tefra](https://github.com/tefra/)
 
