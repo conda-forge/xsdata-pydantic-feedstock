@@ -1,5 +1,5 @@
 {% set name = "xsdata-pydantic" %}
-{% set version = "26.12" %}
+{% set version = "27.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xsdata_pydantic-{{ version }}.tar.gz
-  sha256: 46b2eabdd85f465cc1159557709bad6559ffc33cd44211f6a05a0803e29500fb
+  sha256: e00d9b17f7a1e57afbcba74f2fca6b2e4d5319e2033488985627e6a329173cda
 
 build:
   noarch: python
@@ -17,11 +17,11 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools >=61.2
+    - setuptools >=77.0.0
     - pip
   run:
     - python >={{ python_min }}
-    - pydantic >=2.6
+    - pydantic >=2.11
     - xsdata >=26.11
 
 test:
@@ -34,7 +34,7 @@ test:
     - pip
 
 about:
-  summary: xsdata pydantic plugin
+  summary: Generate pydantic models from XML schemas, and read and write XML and JSON with them
   dev_url: https://github.com/tefra/xsdata-pydantic
   home: https://xsdata-pydantic.readthedocs.io/en/latest/
   license: MIT
